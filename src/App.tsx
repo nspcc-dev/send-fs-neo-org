@@ -214,7 +214,7 @@ export const App = () => {
 					)}
 				</Navbar.Menu>
 			</Navbar>
-			<main style={{ minHeight: 'calc(100vh - 218px)' }}>
+			<main>
 				<Routes>
 					<Route
 						path="/"
