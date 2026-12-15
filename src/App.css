@@ -8,6 +8,11 @@ body {
     -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
 }
 
+main {
+    min-height: calc(100vh - 218px);
+    min-height: calc(100dvh - 218px);
+}
+
 a {
     text-decoration: none;
 }
